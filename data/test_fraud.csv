@@ -1,0 +1,5 @@
+Claim_Amount,Patient_Age,Deductible_Amount,CoPay_Amount,Number_of_Previous_Claims_Patient,Number_of_Previous_Claims_Provider,Provider_Patient_Distance_Miles,Is_Fraudulent
+2000,45,300,50,2,5,15,0
+4500,52,1000,100,1,3,20,1
+1800,35,250,40,0,1,5,0
+7800,60,500,80,3,4,30,1

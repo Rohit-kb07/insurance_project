@@ -1,0 +1,4 @@
+policy_name,coverage_amount,premium,benefits,min_age,max_age,min_coverage
+Basic Health Plan,100000,3000,"Covers hospitalization",18,60,5000
+Silver Shield,200000,4500,"OPD + IPD",21,65,10000
+Gold Secure,500000,7500,"OPD + IPD + Maternity",25,70,20000
